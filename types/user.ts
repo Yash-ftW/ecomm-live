@@ -28,7 +28,6 @@ export interface User {
   crypto: Crypto;
   role: string;
 }
-[];
 
 export interface Hair {
   color: string;
